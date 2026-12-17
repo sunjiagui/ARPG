@@ -2,7 +2,7 @@
 
 基于 Unity 的动作角色扮演游戏战斗练习项目，实现了技能系统、UI 框架、有限状态机、对象池等核心模块。
 
-演示视频链接： [【28届实习，ARPG项目演示】](【28届游戏客户端实习作品展示】https://www.bilibili.com/video/BV1rDmdzaE5V?vd_source=f5e89f8dc4896c7a1d8d179eab8ae72e)
+演示视频链接： [【28届实习，ARPG项目演示】](https://www.bilibili.com/video/BV1rDmdzaE5V?vd_source=f5e89f8dc4896c7a1d8d179eab8ae72e)
 
 ## 游戏流程
 
